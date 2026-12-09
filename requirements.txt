@@ -1,0 +1,5 @@
+numpy
+PyWavelets
+dpkt
+matplotlib
+torch
